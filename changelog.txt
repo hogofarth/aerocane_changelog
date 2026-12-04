@@ -2,6 +2,15 @@
 
 ## [Added] :
 + Added Create Propulsion: Simulated.
++ Added Create: Connected.
++ Added Create: Blocks & Bogies.
++ Added Create: Bits 'n Tracks CE.
++ Added Create: Compact Additions.
++ Added Create: Loconautics.
++ Added Create: Compact Transmission.
++ Added Create: Jukebox Displays
++ Added Pretty in Pink.
++ Added Contraption Lights Compat.
 
 ## [Removed] :
 - Removed Create: Beamline.
