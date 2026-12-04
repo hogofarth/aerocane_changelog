@@ -1,0 +1,9 @@
+# Aerocane 1.5a
+
+## [Added] :
++ Added Create: Power Loader.
++ Added Create: Aeroworks.
++ Added Mine Levitite.
+
+## [Changed] :
+~ Updated a lot of mods, mostly bug fixes rather than feature updates.
