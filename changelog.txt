@@ -16,5 +16,6 @@
 - Removed Create: Beamline.
 
 ## [Changed] :
+~ Updated most of the art.
 ~ 20 New menu tracks.
 ~ Updated several mods. No feature updates.
