@@ -11,6 +11,7 @@
 + Added Create: Jukebox Displays
 + Added Pretty in Pink.
 + Added Contraption Lights Compat.
++ Added Artifacts.
 
 ## [Removed] :
 - Removed Create: Beamline.
@@ -19,3 +20,4 @@
 ~ Updated most of the art.
 ~ 20 New menu tracks.
 ~ Updated several mods. No feature updates.
+~ Vanilla bosses have been buffed and now drop Artifacts when killed.
