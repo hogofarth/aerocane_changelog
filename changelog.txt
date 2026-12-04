@@ -8,7 +8,7 @@
 + Added Create: Compact Additions.
 + Added Create: Loconautics.
 + Added Create: Compact Transmission.
-+ Added Create: Jukebox Displays
++ Added Create: Jukebox Displays.
 + Added Pretty in Pink.
 + Added Contraption Lights Compat.
 + Added Artifacts.
